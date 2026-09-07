@@ -1,8 +1,51 @@
-# Beacon — Trip Companion Platform
+# Voyager — Trip Companion Platform
 
-*(working name — see "Naming" section at bottom)*
+**Temporary tagline:** *Split expenses. Enjoy the trip.*
+
+*(Voyager is a provisional working name and must pass trademark, domain, and app-store checks before public launch.)*
 
 *Astrounaut's group-travel super-app: **the app you literally can't leave home without**. Splits money, guards documents, tracks safety, holds memories, earns stripes.*
+
+---
+
+## TL;DR — What we're actually building (phased)
+
+**Long-term (v5):** A trip platform where users post trips and other travelers — especially solo travelers — can request to join. Once a group forms, the app runs everything the trip needs: expenses, photos, location, docs, safety, gamification.
+*Think: JoinMyTrip + Splitwise + Google Photos + Life360, bundled as "trip mode."*
+
+**Short-term (v1, ships in 4–6 weeks):** Just the expense-splitting utility with WhatsApp-based invites. Nothing else.
+
+### v1 spec (first cut)
+1. Create a trip (name, dates, destination, base currency)
+2. Share WhatsApp invite link with the group
+3. Log expenses (amount, payer, split-across, category)
+4. Unequal splits (percent / shares / itemized)
+5. Live "who owes whom" with debt-simplification
+6. Multi-currency + live FX for international trips
+7. Settle-up via UPI deep-link (PhonePe / GPay / Paytm)
+
+**Explicitly deferred to later versions:** trip discovery, stranger matching, photo drive, document vault, location ping, SOS, itinerary, gamification, KYC. All in this brief, but not in v1.
+
+### Phased roadmap
+| Version | Timeline | What ships | Layer |
+|---|---|---|---|
+| **v1** | 6 weeks | Expenses + WhatsApp invite | Utility |
+| **v2** | 3 months | Photos + itinerary + basic location ping | Trip mode |
+| **v3** | 6 months | Discovery feed — browse trips others posted, request to join | Social layer begins |
+| **v4** | 9 months | KYC + reviews + verified profiles | Trust layer |
+| **v5** | 12 months | Booking fees, insurance/eSIM revenue share | Monetization at scale |
+
+### Why utility → platform order
+The v5 vision requires **trust** — people won't join strangers on a multi-day trip via an unknown startup. Trust is earned via track record. v1 builds that track record by solving an unglamorous universal problem (splitting trip money) with no strong Indian incumbent. Every v1 user is trip metadata that seeds the v3 discovery feed.
+
+### Target users
+- **v1:** Indian group travelers — college trips, friend groups going Bali/Vietnam/Thailand, wedding parties, family trips. UPI + WhatsApp native.
+- **v5:** expands to solo travelers globally, wedge on solo female travelers in urban India.
+
+### Tech stack (recommended, unconfirmed)
+- Frontend: **React Native + Expo** (one codebase iOS + Android)
+- Backend: **Supabase** (Postgres + auth + realtime + storage in one — fastest to MVP)
+- Auth: **phone + OTP** (WhatsApp culture in India = phone-first)
 
 ---
 
